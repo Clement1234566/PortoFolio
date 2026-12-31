@@ -70,6 +70,11 @@
     #projects { padding:6rem 4rem;max-width:1200px;margin:0 auto; }
     .projects-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1.5rem; }
 
+    .project-category { margin-bottom:5rem; }
+    .project-category-heading { margin-bottom:1.7rem;padding-bottom:1.2rem;border-bottom:1px solid var(--border); }
+    .project-category-heading h3 { font-family:'Space Grotesk',sans-serif;font-size:clamp(1.45rem,3vw,2rem);font-weight:700;margin-bottom:.6rem; }
+    .project-category-heading > p:last-child { color:var(--muted);font-size:.9rem;line-height:1.7; }
+
     /* Project Card */
     .project-card { background:var(--surface);border:1px solid var(--border);border-radius:20px;overflow:hidden;backdrop-filter:blur(12px);transition:border-color .25s,transform .25s,box-shadow .25s;position:relative;display:flex;flex-direction:column; }
     .project-card::before { content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--indigo),var(--cyan));opacity:0;transition:opacity .25s; }
@@ -349,9 +354,10 @@
     <h2 class="section-title">Projects</h2>
   </div>
   <p class="project-intro reveal" style="max-width:760px;margin:-2rem auto 3rem;text-align:center;color:var(--muted);line-height:1.8">Selected work from 2025–2026, including enterprise applications, document workflows, data science, and optimization. Internal projects are described at a high level to respect confidentiality.</p>
-  <div class="projects-grid">
-
-    <article class="project-card reveal" style="transition-delay:0s">
+  <div class="project-category" id="project-category-1">
+    <div class="project-category-heading reveal"><p class="section-eyebrow">01 / SPECIALIZATION</p><h3>Full Stack IT / Software Engineering</h3><p>Enterprise applications, operational systems, and end-to-end web development.</p></div>
+    <div class="projects-grid">
+<article class="project-card reveal" style="transition-delay:0s">
       <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
         <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 01</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Sticker QC — Quality Control Workflow</div></div>
         <div class="screenshot-overlay"></div>
@@ -365,7 +371,7 @@
       </div>
     </article>
 
-    <article class="project-card reveal" style="transition-delay:0.05s">
+<article class="project-card reveal" style="transition-delay:0.05s">
       <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
         <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 02</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">DCA — Document Control &amp; Approval</div></div>
         <div class="screenshot-overlay"></div>
@@ -379,7 +385,7 @@
       </div>
     </article>
 
-    <article class="project-card reveal" style="transition-delay:0.1s">
+<article class="project-card reveal" style="transition-delay:0.1s">
       <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
         <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 03</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">WMS2 — Warehouse Operations &amp; Floor Map</div></div>
         <div class="screenshot-overlay"></div>
@@ -393,7 +399,7 @@
       </div>
     </article>
 
-    <article class="project-card reveal" style="transition-delay:0.15000000000000002s">
+<article class="project-card reveal" style="transition-delay:0.15000000000000002s">
       <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
         <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 04</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">HR Souvenir Redemption</div></div>
         <div class="screenshot-overlay"></div>
@@ -407,63 +413,7 @@
       </div>
     </article>
 
-    <article class="project-card reveal" style="transition-delay:0s">
-      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
-        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 05</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Attendance Anomaly Detection</div></div>
-        <div class="screenshot-overlay"></div>
-      </div>
-      <div class="project-body">
-        <p class="project-badge">2026 · Analytics</p>
-        <h3 class="project-title">Attendance Anomaly Detection</h3>
-        <p class="project-desc">Rule-based attendance validation identifying missing or swapped punches, near-duplicate records, shift-specific timing, and overtime exceptions.</p>
-        <div class="project-tags"><span class="tag">Data Validation</span><span class="tag">Anomaly Detection</span><span class="tag">Shift Rules</span></div>
-        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
-      </div>
-    </article>
-
-    <article class="project-card reveal" style="transition-delay:0.05s">
-      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
-        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 06</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Thyroid Cancer Classification</div></div>
-        <div class="screenshot-overlay"></div>
-      </div>
-      <div class="project-body">
-        <p class="project-badge">2025–2026 · Machine Learning</p>
-        <h3 class="project-title">Thyroid Cancer Classification</h3>
-        <p class="project-desc">Compared classification pipelines and tuned XGBoost models for benign versus malignant prediction; best recorded accuracy 79.61% and ROC-AUC 0.86 on project evaluation.</p>
-        <div class="project-tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span><span class="tag">Classification</span></div>
-        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
-      </div>
-    </article>
-
-    <article class="project-card reveal" style="transition-delay:0.1s">
-      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
-        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 07</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Lion Air Sentiment Analysis</div></div>
-        <div class="screenshot-overlay"></div>
-      </div>
-      <div class="project-body">
-        <p class="project-badge">2025 · NLP</p>
-        <h3 class="project-title">Lion Air Sentiment Analysis</h3>
-        <p class="project-desc">Indonesian airline review sentiment classification using TF-IDF and Random Forest, with approximately 75% evaluation accuracy.</p>
-        <div class="project-tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Random Forest</span></div>
-        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
-      </div>
-    </article>
-
-    <article class="project-card reveal" style="transition-delay:0.15000000000000002s">
-      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
-        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 08</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Nurse Scheduling Optimization</div></div>
-        <div class="screenshot-overlay"></div>
-      </div>
-      <div class="project-body">
-        <p class="project-badge">2026 · Optimization</p>
-        <h3 class="project-title">Nurse Scheduling Optimization</h3>
-        <p class="project-desc">Genetic-algorithm scheduling prototype for 10 nurses across seven days and three shifts, incorporating weekly limits and rest constraints.</p>
-        <div class="project-tags"><span class="tag">Python</span><span class="tag">Genetic Algorithm</span><span class="tag">Scheduling</span></div>
-        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
-      </div>
-    </article>
-
-    <article class="project-card reveal" style="transition-delay:0s">
+<article class="project-card reveal" style="transition-delay:0s">
       <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
         <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 09</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">WashGo — On-Demand Vehicle Care</div></div>
         <div class="screenshot-overlay"></div>
@@ -477,8 +427,7 @@
       </div>
     </article>
 
-    <!-- WMS -->
-    <div class="project-card reveal" style="transition-delay:.05s">
+<div class="project-card reveal" style="transition-delay:.05s">
       <div class="project-screenshot">
         <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
           <rect width="420" height="200" fill="#1a1f2e"/>
@@ -558,8 +507,7 @@
       </div>
     </div>
 
-    <!-- CHATBOT IKT -->
-    <div class="project-card reveal" style="transition-delay:.1s">
+<div class="project-card reveal" style="transition-delay:.1s">
       <div class="project-screenshot">
         <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
           <rect width="420" height="200" fill="#111827"/>
@@ -618,8 +566,7 @@
       </div>
     </div>
 
-    <!-- CAR SALES -->
-    <div class="project-card reveal" style="transition-delay:.15s">
+<div class="project-card reveal" style="transition-delay:.15s">
       <div class="project-screenshot">
         <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
           <rect width="420" height="200" fill="#f9fafb"/>
@@ -685,8 +632,7 @@
       </div>
     </div>
 
-    <!-- MERCHANDISE DISTRIBUTION -->
-    <div class="project-card reveal" style="transition-delay:.2s">
+<div class="project-card reveal" style="transition-delay:.2s">
       <div class="project-screenshot">
         <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
           <rect width="420" height="200" fill="#0f172a"/>
@@ -727,8 +673,7 @@
       </div>
     </div>
 
-    <!-- SMS -->
-    <div class="project-card reveal" style="transition-delay:.25s">
+<div class="project-card reveal" style="transition-delay:.25s">
       <div class="project-screenshot">
         <svg viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
           <rect width="420" height="200" fill="#f8fafc"/>
@@ -782,7 +727,73 @@
         <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Private Project</span></div>
       </div>
     </div>
+    </div>
+  </div>
 
+  <div class="project-category" id="project-category-2">
+    <div class="project-category-heading reveal"><p class="section-eyebrow">02 / SPECIALIZATION</p><h3>Data Science</h3><p>Machine learning, natural language processing, and optimization projects.</p></div>
+    <div class="projects-grid">
+<article class="project-card reveal" style="transition-delay:0.05s">
+      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
+        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 06</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Thyroid Cancer Classification</div></div>
+        <div class="screenshot-overlay"></div>
+      </div>
+      <div class="project-body">
+        <p class="project-badge">2025–2026 · Machine Learning</p>
+        <h3 class="project-title">Thyroid Cancer Classification</h3>
+        <p class="project-desc">Compared classification pipelines and tuned XGBoost models for benign versus malignant prediction; best recorded accuracy 79.61% and ROC-AUC 0.86 on project evaluation.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span><span class="tag">Classification</span></div>
+        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
+      </div>
+    </article>
+
+<article class="project-card reveal" style="transition-delay:0.1s">
+      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
+        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 07</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Lion Air Sentiment Analysis</div></div>
+        <div class="screenshot-overlay"></div>
+      </div>
+      <div class="project-body">
+        <p class="project-badge">2025 · NLP</p>
+        <h3 class="project-title">Lion Air Sentiment Analysis</h3>
+        <p class="project-desc">Indonesian airline review sentiment classification using TF-IDF and Random Forest, with approximately 75% evaluation accuracy.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">TF-IDF</span><span class="tag">Random Forest</span></div>
+        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
+      </div>
+    </article>
+
+<article class="project-card reveal" style="transition-delay:0.15000000000000002s">
+      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
+        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 08</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Nurse Scheduling Optimization</div></div>
+        <div class="screenshot-overlay"></div>
+      </div>
+      <div class="project-body">
+        <p class="project-badge">2026 · Optimization</p>
+        <h3 class="project-title">Nurse Scheduling Optimization</h3>
+        <p class="project-desc">Genetic-algorithm scheduling prototype for 10 nurses across seven days and three shifts, incorporating weekly limits and rest constraints.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">Genetic Algorithm</span><span class="tag">Scheduling</span></div>
+        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
+      </div>
+    </article>
+    </div>
+  </div>
+
+  <div class="project-category" id="project-category-3">
+    <div class="project-category-heading reveal"><p class="section-eyebrow">03 / SPECIALIZATION</p><h3>Data Analyst</h3><p>Data quality, rule-based analysis, and operational insights.</p></div>
+    <div class="projects-grid">
+<article class="project-card reveal" style="transition-delay:0s">
+      <div class="project-screenshot" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 75% 25%,rgba(34,211,238,.17),transparent 48%),linear-gradient(135deg,#17213d,#0b1020)">
+        <div style="text-align:center;padding:1.5rem"><div style="font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.18em;color:#22D3EE;margin-bottom:1rem">PROJECT / 05</div><div style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;font-weight:700;color:#F8FAFC">Attendance Anomaly Detection</div></div>
+        <div class="screenshot-overlay"></div>
+      </div>
+      <div class="project-body">
+        <p class="project-badge">2026 · Analytics</p>
+        <h3 class="project-title">Attendance Anomaly Detection</h3>
+        <p class="project-desc">Rule-based attendance validation identifying missing or swapped punches, near-duplicate records, shift-specific timing, and overtime exceptions.</p>
+        <div class="project-tags"><span class="tag">Data Validation</span><span class="tag">Anomaly Detection</span><span class="tag">Shift Rules</span></div>
+        <div class="project-links"><span class="project-link" style="color:var(--muted);cursor:default">Project overview · Source not public</span></div>
+      </div>
+    </article>
+    </div>
   </div>
 </section>
 
