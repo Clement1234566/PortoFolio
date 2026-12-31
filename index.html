@@ -128,6 +128,35 @@
       .featured-card .project-screenshot{height:200px}
       footer{flex-direction:column;gap:.5rem;text-align:center}
     }
+  
+    /* Modern bright theme: accessible contrast and airy surfaces */
+    :root { --bg:#f7f9ff;--bg2:#edf2ff;--surface:#ffffff;--border:#dbe3f0;--indigo:#4f46e5;--indigo-lt:#4338ca;--cyan:#087e9a;--text:#17233a;--muted:#52617a;--faint:#e6ebf6; }
+    body {background:linear-gradient(145deg,#f8faff 0%,#eef4ff 48%,#fff 100%);cursor:auto;}
+    #cursor,#cursor-ring {display:none!important;}
+    #bg-canvas {opacity:.09;}
+    nav {background:rgba(255,255,255,.88);box-shadow:0 3px 24px rgba(35,54,91,.06);padding-top:1rem;padding-bottom:1rem;}
+    .nav-logo {color:#4338ca;}
+    .hero-name {background:linear-gradient(110deg,#192744 10%,#4f46e5 62%,#0f91ac 100%);-webkit-background-clip:text;background-clip:text;}
+    .hero-eyebrow,.about-label,.section-eyebrow,.skill-category-label {color:#4f46e5;}
+    .hero-title span,.about-heading em,.stat-number,.project-link {color:#4338ca;}
+    .btn-primary {border-radius:13px;box-shadow:0 10px 26px rgba(79,70,229,.2);cursor:pointer;}
+    .btn-ghost {border-radius:13px;background:#fff;color:#334155;cursor:pointer;}
+    .chip,.stat-card,.skill-card,.project-card,.contact-card {background:#fff;box-shadow:0 8px 28px rgba(39,62,106,.055);}
+    .chip:hover {color:#4338ca;}
+    .skill-card:hover,.stat-card:hover,.project-card:hover {box-shadow:0 20px 48px rgba(50,69,120,.13);border-color:#b7c2f7;}
+    .project-card {border-radius:22px;}
+    .project-card:hover {box-shadow:0 24px 54px rgba(49,62,105,.15);}
+    .project-badge {background:#eef0ff;color:#4338ca;border-color:#d8dcff;}
+    .tag {background:#f2f5fb;color:#465670;}
+    .project-link {cursor:pointer;}
+    .project-screenshot {background:#e8edfa;}
+    .screenshot-overlay {background:linear-gradient(to bottom,transparent 65%,rgba(239,243,255,.35));}
+    .project-category-heading {padding:1.3rem 1.5rem;border:1px solid #dce4f5;border-radius:18px;background:linear-gradient(110deg,#fff,#f0f3ff);margin-bottom:1.6rem;}
+    .project-category-heading h3 {color:#1f2c4b;}
+    .project-category-heading > p:last-child {color:#52617a;}
+    a {cursor:pointer;}
+    @media (max-width:700px) {nav {padding:.9rem 1.25rem;} .project-category-heading {padding:1rem;} .hero-cta {flex-wrap:wrap;justify-content:center;} }
+
   </style>
 </head>
 <body>
@@ -170,7 +199,7 @@
   <div class="reveal">
     <p class="about-label">About Me</p>
     <h2 class="about-heading">Data is the <em>new language</em> I speak</h2>
-    <p class="about-body">Hi! I'm <strong>Clement Chayadi</strong>, a Data Science student born on <strong>September 15, 2005</strong>, studying at <strong>Bina Nusantara University</strong>. I'm passionate about transforming raw data into meaningful insights and building AI-powered solutions. I have a deep love for AI — I constantly explore and learn various AI technologies, tools, and models, from classical machine learning to generative AI and large language models.<br/><br/>I enjoy exploring data, building machine learning models, and crafting visualizations that tell a story. Every dataset is a challenging puzzle waiting to be solved.<br/><br/>I completed an IT internship at <strong>PT Indah Kiat Pulp &amp; Paper</strong> in 2026, contributing to warehouse, document-control, and internal workflow projects using <strong>PHP, SQL Server, and web technologies</strong>.</p>
+    <p class="about-body">Hi! I'm <strong>Clement Chayadi</strong>, a Data Science student born on <strong>September 15, 2005</strong>, studying at <strong>Bina Nusantara University</strong>. I'm passionate about transforming raw data into meaningful insights and building AI-powered solutions. I have a deep love for AI — I constantly explore and learn various AI technologies, tools, and models, from classical machine learning to generative AI and large language models.<br/><br/>I enjoy exploring data, building machine learning models, and crafting visualizations that tell a story. Every dataset is a challenging puzzle waiting to be solved.<br/><br/>I have been undertaking an IT internship at <strong>PT Indah Kiat Pulp &amp; Paper</strong> from February 2026 to February 2027, contributing to warehouse, document-control, and internal workflow projects using <strong>PHP, SQL Server, and web technologies</strong>.</p>
   </div>
   <div class="stats-grid reveal" style="transition-delay:.15s">
     <div class="stat-card"><div class="stat-number">2027</div><div class="stat-label">Expected Graduation</div></div>
@@ -182,7 +211,7 @@
         <div style="width:9px;height:9px;border-radius:50%;background:#22D3EE;box-shadow:0 0 10px #22D3EE;animation:scrollPulse 2s ease-in-out infinite;flex-shrink:0"></div>
         <div>
           <div style="font-family:'Space Grotesk',sans-serif;font-size:1rem;font-weight:700;color:#22D3EE">IT Internship — PT Indah Kiat Pulp &amp; Paper</div>
-          <div style="font-size:.82rem;color:var(--muted);margin-top:.25rem">Alam Sutera &nbsp;·&nbsp; 2026 internship &nbsp;·&nbsp; Warehouse systems, document control &amp; IT support</div>
+          <div style="font-size:.82rem;color:var(--muted);margin-top:.25rem">Alam Sutera &nbsp;·&nbsp; Feb 2026 – Feb 2027 &nbsp;·&nbsp; Warehouse systems, document control &amp; IT support</div>
         </div>
       </div>
     </div>
@@ -353,7 +382,7 @@
     <p class="section-eyebrow">Work</p>
     <h2 class="section-title">Projects</h2>
   </div>
-  <p class="project-intro reveal" style="max-width:760px;margin:-2rem auto 3rem;text-align:center;color:var(--muted);line-height:1.8">Selected work from 2025–2026, including enterprise applications, document workflows, data science, and optimization. Internal projects are described at a high level to respect confidentiality.</p>
+  <p class="project-intro reveal" style="max-width:760px;margin:-2rem auto 3rem;text-align:center;color:var(--muted);line-height:1.8">Selected work from 2025–2027, including enterprise applications, document workflows, data science, and optimization. Internal projects are described at a high level to respect confidentiality.</p>
   <div class="project-category" id="project-category-1">
     <div class="project-category-heading reveal"><p class="section-eyebrow">01 / SPECIALIZATION</p><h3>Full Stack IT / Software Engineering</h3><p>Enterprise applications, operational systems, and end-to-end web development.</p></div>
     <div class="projects-grid">
@@ -871,7 +900,7 @@
 </section>
 
 <footer>
-  <span>© 2026 Clement Chayadi. All rights reserved.</span>
+  <span>© 2027 Clement Chayadi. All rights reserved.</span>
   <span class="footer-mono">Data Science · Bina Nusantara University · 2027</span>
 </footer>
 
