@@ -210,7 +210,27 @@
       #cursor-ring {transition:none;}
     }
 
-  </style>
+  
+/* Original-style cursor restored, enhanced interaction */
+@media (hover:hover) and (pointer:fine){
+ #cursor {width:12px;height:12px;background:#9b8cff;box-shadow:none;mix-blend-mode:normal;transition:width .2s,height .2s,background .2s;}
+ #cursor-ring {width:36px;height:36px;border:1.5px solid rgba(155,140,255,.6);box-shadow:none;transition:width .2s,height .2s,border-color .2s;}
+ body,a,button,.project-card,.contact-card {cursor:none!important;}
+}
+@keyframes shineSweep {0%{transform:translateX(-160%) rotate(20deg)}100%{transform:translateX(420%) rotate(20deg)}}
+@media(hover:hover) and (pointer:fine){
+ .project-card .project-screenshot::after {content:'';position:absolute;inset:-50% auto -50% 0;width:25%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);transform:translateX(-160%) rotate(20deg);pointer-events:none;z-index:2;}
+ .project-card:hover .project-screenshot::after {animation:shineSweep 1s ease-out;}
+}
+.btn-primary,.btn-ghost,.email-cta {position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,background .25s;}
+.btn-primary:hover,.btn-ghost:hover,.email-cta:hover {transform:translateY(-3px);}
+.skill-card,.stat-card,.contact-card {transition:transform .28s ease,border-color .28s,box-shadow .28s;}
+.skill-card:hover,.stat-card:hover,.contact-card:hover {transform:translateY(-5px);}
+@keyframes floatSoft {0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.scroll-hint .scroll-line {animation:scrollPulse 2s ease-in-out infinite;}
+@media(prefers-reduced-motion:reduce){.project-card:hover .project-screenshot::after{animation:none!important}.skill-card,.stat-card,.contact-card{transition:none!important}}
+
+</style>
 </head>
 <body>
 <div id="cursor"></div>
@@ -964,8 +984,8 @@
   document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
   (function a(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cursor.style.left=mx+'px';cursor.style.top=my+'px';ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
   document.querySelectorAll('a,button,.skill-pill,.stat-card,.contact-card,.project-card').forEach(el=>{
-    el.addEventListener('mouseenter',()=>{cursor.style.width='20px';cursor.style.height='20px';cursor.style.background='var(--cyan)';ring.style.width='50px';ring.style.height='50px';});
-    el.addEventListener('mouseleave',()=>{cursor.style.width='12px';cursor.style.height='12px';cursor.style.background='var(--indigo)';ring.style.width='36px';ring.style.height='36px';});
+    el.addEventListener('mouseenter',()=>{cursor.style.width='20px';cursor.style.height='20px';cursor.style.background='#5de2d1';ring.style.width='50px';ring.style.height='50px';ring.style.borderColor='rgba(93,226,209,.8)';});
+    el.addEventListener('mouseleave',()=>{cursor.style.width='12px';cursor.style.height='12px';cursor.style.background='#9b8cff';ring.style.width='36px';ring.style.height='36px';ring.style.borderColor='rgba(155,140,255,.6)';});
   });
 
   /* Particle canvas */
