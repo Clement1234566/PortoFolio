@@ -157,6 +157,43 @@
     a {cursor:pointer;}
     @media (max-width:700px) {nav {padding:.9rem 1.25rem;} .project-category-heading {padding:1rem;} .hero-cta {flex-wrap:wrap;justify-content:center;} }
 
+  
+    /* Midnight Aurora — balanced slate, teal and violet palette */
+    :root {--bg:#111827;--bg2:#19243a;--surface:rgba(35,49,73,.84);--border:rgba(157,181,219,.19);--indigo:#9b8cff;--indigo-lt:#c0b7ff;--cyan:#5de2d1;--text:#f0f4ff;--muted:#b4c3d9;--faint:#26334b;}
+    body {color:var(--text);background:radial-gradient(ellipse at 15% 8%,rgba(101,83,184,.25),transparent 35%),radial-gradient(ellipse at 88% 30%,rgba(30,161,155,.15),transparent 35%),linear-gradient(145deg,#111827,#19243a 48%,#152238);background-attachment:fixed;}
+    #bg-canvas {opacity:.32;}
+    nav {background:rgba(19,29,48,.82);border-bottom:1px solid rgba(177,194,229,.16);box-shadow:0 8px 35px rgba(0,0,0,.13);}
+    .nav-logo,.hero-eyebrow,.about-label,.section-eyebrow,.skill-category-label {color:#bcb2ff;}
+    .nav-links a:hover {color:#fff;}
+    .hero-name {background:linear-gradient(110deg,#f8faff 5%,#bdb1ff 55%,#62e5d6 100%);-webkit-background-clip:text;background-clip:text;}
+    .hero-title span,.about-heading em,.stat-number,.project-link {color:#bfb6ff;}
+    .chip,.stat-card,.skill-card,.project-card,.contact-card {background:rgba(35,49,73,.84);border-color:rgba(157,181,219,.2);box-shadow:0 12px 36px rgba(3,9,24,.16);backdrop-filter:blur(16px);}
+    .chip:hover {color:#e4dfff;border-color:#9b8cff;}
+    .btn-primary {background:linear-gradient(115deg,#7567df,#6456d4);box-shadow:0 9px 28px rgba(104,87,217,.28);color:white;}
+    .btn-primary:hover {background:linear-gradient(115deg,#8a7cf1,#6e60e2);box-shadow:0 13px 38px rgba(104,87,217,.38);}
+    .btn-ghost {background:rgba(37,51,76,.78);color:#e3e9f7;border-color:rgba(170,190,224,.3);}
+    .btn-ghost:hover {background:rgba(52,68,98,.92);color:#fff;}
+    .project-card {border-radius:22px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .3s;}
+    .project-card:hover {transform:translateY(-9px);border-color:rgba(158,143,255,.58);box-shadow:0 25px 65px rgba(4,9,27,.34),0 0 0 1px rgba(93,226,209,.08);}
+    .skill-card:hover,.stat-card:hover,.contact-card:hover {border-color:rgba(158,143,255,.55);box-shadow:0 18px 44px rgba(4,9,27,.26);}
+    .project-badge {background:rgba(146,126,255,.17);color:#d0c9ff;border-color:rgba(162,147,255,.35);}
+    .tag {background:rgba(144,164,203,.12);color:#d2dced;border-color:rgba(160,181,217,.17);}
+    .project-screenshot {background:#1a2540;}
+    .screenshot-overlay {background:linear-gradient(to bottom,transparent 55%,rgba(17,26,46,.5));}
+    .project-category-heading {background:linear-gradient(115deg,rgba(67,63,121,.52),rgba(32,67,81,.46));border:1px solid rgba(169,174,232,.27);box-shadow:0 15px 38px rgba(5,13,34,.13);}
+    .project-category-heading h3 {color:#f5f5ff;}
+    .project-category-heading > p:last-child {color:#c1cce0;}
+    .project-category-heading::before {content:'';display:block;width:46px;height:3px;border-radius:9px;background:linear-gradient(90deg,#ab9bff,#62e5d6);margin-bottom:1rem;}
+    #hero::before {content:'';position:absolute;width:min(68vw,680px);aspect-ratio:1;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(123,104,238,.19),rgba(45,185,171,.07) 40%,transparent 70%);filter:blur(22px);animation:auroraFloat 12s ease-in-out infinite alternate;pointer-events:none;}
+    .hero-chips .chip {transition:transform .25s,border-color .25s,background .25s;}
+    .hero-chips .chip:hover {transform:translateY(-4px);background:rgba(105,93,179,.22);}
+    .project-card::before {opacity:.65;background:linear-gradient(90deg,#aa98ff,#5de2d1);}
+    .project-card:hover::before {opacity:1;}
+    .reveal.visible {animation:subtleArrival .65s both;}
+    @keyframes auroraFloat {from{transform:translate(-8%, -5%) scale(.93)}to{transform:translate(10%,7%) scale(1.13)}}
+    @keyframes subtleArrival {from{filter:blur(3px)}to{filter:blur(0)}}
+    @media(prefers-reduced-motion:reduce){#hero::before{animation:none}.reveal.visible{animation:none}.project-card,.chip{transition:none!important}}
+
   </style>
 </head>
 <body>
