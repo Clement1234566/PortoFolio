@@ -194,6 +194,22 @@
     @keyframes subtleArrival {from{filter:blur(3px)}to{filter:blur(0)}}
     @media(prefers-reduced-motion:reduce){#hero::before{animation:none}.reveal.visible{animation:none}.project-card,.chip{transition:none!important}}
 
+  
+    /* Interactive cursor: enabled for precise-pointer devices */
+    @media (hover:hover) and (pointer:fine) {
+      body, a, button, .project-link {cursor:none;}
+      #cursor,#cursor-ring {display:block!important;}
+      #cursor {background:#a99aff;box-shadow:0 0 15px rgba(169,154,255,.45);mix-blend-mode:screen;}
+      #cursor-ring {border-color:rgba(93,226,209,.7);box-shadow:0 0 18px rgba(93,226,209,.14);}
+    }
+    @media (hover:none), (pointer:coarse) {
+      #cursor,#cursor-ring {display:none!important;}
+      body,a,button {cursor:auto;}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      #cursor-ring {transition:none;}
+    }
+
   </style>
 </head>
 <body>
